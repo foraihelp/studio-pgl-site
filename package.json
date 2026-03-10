@@ -1,6 +1,14 @@
 {
+  "name": "studio-pgl-site",
+  "version": "0.1.0",
   "dependencies": {
-    "framer-motion": "^12.35.2",
-    "lucide-react": "^0.577.0"
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "framer-motion": "^11.0.0",
+    "lucide-react": "^0.300.0"
+  },
+  "scripts": {
+    "start": "react-scripts start"
   }
 }
